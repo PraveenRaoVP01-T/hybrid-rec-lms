@@ -1,0 +1,199 @@
+course_id,title,description,tags,category,difficulty,duration_hours,instructor
+1,Python for Beginners,Learn Python from scratch with hands-on projects,python programming beginner coding scripting,Programming,Beginner,12,Dr. Angela Yu
+2,Advanced Python Mastery,Master OOP decorators generators async and more,python oop advanced metaprogramming,Programming,Advanced,18,José Salvatierra
+3,Data Science with Python,Complete path from pandas to machine learning,pandas numpy matplotlib scikit-learn data-science,Data Science,Intermediate,25,Andrei Neagoie
+4,Machine Learning A-Z,Learn ML from basics to deep learning with Python and R,machine-learning deep-learning neural-networks,Data Science,Intermediate,44,Kirill Eremenko
+5,Web Development Bootcamp,Build 20+ real websites with HTML CSS JS Node React,html css javascript react node fullstack,Web Development,Beginner,65,Colt Steele
+6,React - The Complete Guide,Master React hooks context Redux and Next.js,react redux nextjs javascript frontend,Web Development,Advanced,48,Maximilian Schwarzmüller
+7,SQL - The Complete Course,Master SQL from zero to expert with real databases,sql postgresql mysql database queries,Databases,Intermediate,15,Daniel Walter Scott
+8,Excel for Data Analysis,From VLOOKUP to Power Query and Power BI,excel pivot-tables power-query dashboards,Business,Beginner,10,Leila Gharani
+9,Digital Marketing Masterclass,SEO Google Ads Facebook Ads email marketing,digital-marketing seo ppc social-media,Marketing,Intermediate,22,Phil Ebiner
+10,UI/UX Design with Figma,Design beautiful apps and websites from scratch,figma ui ux design prototyping wireframing,Design,Beginner,14,Sarah Doody
+11,JavaScript Algorithms & Data Structures,Master coding interviews and problem solving,javascript algorithms leetcode interview,Programming,Intermediate,20,Andrei Neagoie
+12,The Complete Ethical Hacking Course,Learn penetration testing Kali Linux and more,ethical-hacking cybersecurity kali-linux,Security,Intermediate,28,Zaid Sabih
+13,Blockchain and Cryptocurrency,Understand Bitcoin Ethereum and smart contracts,blockchain cryptocurrency ethereum solidity,Blockchain,Beginner,10,George Levy
+14,Power BI for Business Intelligence,Build stunning dashboards and reports,power-bi dax data-visualization,Business,Intermediate,12,Maven Analytics
+15,Generative AI with ChatGPT & LLMs,Build apps with GPT-4 Claude Gemini and more,generative-ai llm openai langchain,AI,Intermediate,16,Zero to Mastery
+16,Complete AWS Certified Solutions Architect,Master AWS from zero to certified with labs and quizzes,aws cloud-computing devops certification,Cloud Computing,Intermediate,38,Jason Dion
+17,Azure Fundamentals AZ-900,Pass the AZ-900 exam and understand Microsoft Azure,azure cloud microsoft certification,Cloud Computing,Beginner,10,Scott Duffy
+18,Docker & Kubernetes - The Complete Guide,Containerize apps and deploy with Kubernetes on AWS/GCP,docker kubernetes devops containers,DevOps,Intermediate,25,Maximilian Schwarzmüller
+19,Linux Mastery - Command Line & Shell Scripting,Become a Linux power user and automate everything,linux bash shell-scripting terminal,System Administration,Intermediate,14,Ziyad Yehia
+20,Complete Cyber Security Course - Volume 1,Network security hacking and ethical hacking fundamentals,cybersecurity networking penetration-testing,Security,Beginner,16,Nathan House
+21,Deep Learning with TensorFlow & Keras,Build neural networks CNNs RNNs and GANs from scratch,deep-learning tensorflow keras neural-networks,AI,Advanced,32,DeepLearning.AI Team
+22,Python Django - The Practical Guide,Build and deploy real web apps with Django and PostgreSQL,python django web-development backend,Web Development,Intermediate,22,Maximilian Schwarzmüller
+23,Node.js - The Complete Guide,MVC REST APIs GraphQL and more with Node Express MongoDB,node.js express mongodb javascript backend,Web Development,Intermediate,40,Maximilian Schwarzmüller
+24,Angular - The Complete Guide,Master Angular TypeScript RxJS and deploy to Firebase,angular typescript frontend javascript,Web Development,Intermediate,35,Maximilian Schwarzmüller
+25,Flutter & Dart - The Complete Guide,Build iOS and Android apps with a single codebase,flutter dart mobile cross-platform,Mobile Development,Intermediate,32,Maximilian Schwarzmüller
+26,Complete SQL Bootcamp 2025,From zero to hero with PostgreSQL and real-world projects,sql postgresql database queries,Databases,Beginner,12,Jose Portilla
+27,Tableau 2025 A-Z,Create beautiful dashboards and tell data stories,tableau data-visualization analytics,Business Intelligence,Beginner,10,Kirill Eremenko
+28,Complete Guide to Elasticsearch,Search and analytics engine used by Netflix and GitHub,elasticsearch logstash kibana search,DevOps,Intermediate,12,Andrei Neagoie
+29,Unity Game Development - Build 7 Games,From 2D platformers to 3D RPGs with C#,unity c-sharp game-development gamedev,Game Development,Intermediate,44,Ben Tristem
+30,Unreal Engine 5 C++ Developer,Learn C++ and Blueprint while building AAA games,unreal-engine blueprint c-plus-plus game-development,Game Development,Advanced,38,Stephen Ulibarri
+31,Complete Blender Creator,Model texture animate and render with Blender,blender 3d-modeling animation rendering,Design,Beginner,28,Grant Abbitt
+32,After Effects CC Masterclass,Motion graphics VFX and animation for film and web,after-effects motion-graphics vfx,Design,Intermediate,20,Louay Zambarakji
+33,Complete Photography Course,Master DSLR mirrorless and smartphone photography,photography composition editing lightroom,Creative,Beginner,15,Phil Ebiner
+34,Graphic Design Masterclass - Photoshop Illustrator InDesign,Professional design skills for print and digital,photoshop illustrator indesign graphic-design,Design,Intermediate,25,Lindsay Marsh
+35,Copywriting - Become a Freelance Copywriter,Write persuasive copy that sells,copywriting marketing freelancing,Marketing,Beginner,8,Phil Ebiner
+36,SEO 2025 - Complete SEO Training,Rank #1 on Google with technical and content SEO,seo search-engine-optimization marketing,Marketing,All Levels,14,Joshua George
+37,Facebook Ads & Instagram Ads 2025,Run profitable ads for e-commerce and lead generation,facebook-ads instagram-ads social-media-marketing,Marketing,Intermediate,16,Ing. Tomas Moravek
+38,Project Management Professional (PMP) Prep,Pass the PMP exam on your first try,pmp project-management agile scrum,Business,Advanced,20,Joseph Phillips
+39,Agile & Scrum Masterclass,Become a certified Scrum Master and lead Agile teams,agile scrum kanban jira,Business,Intermediate,12,Mauricio Rubio
+40,Financial Analyst - Excel & Financial Modeling,Investment banking and corporate finance modeling,financial-modeling excel finance valuation,Finance,Advanced,22,365 Careers
+41,Stock Trading & Investing for Beginners,Technical analysis options and long-term investing,stock-trading investing finance,Finance,Beginner,12,Mohsen Hassan
+42,Complete Python Developer in 2025,Zero to mastery with GUI web scraping automation and more,python automation scripting gui,Programming,Beginner,38,Andrei Neagoie
+43,Go Programming (Golang) - The Complete Guide,Build scalable backends and CLI tools with Go,golang concurrency backend programming,Programming,Intermediate,18,Maximilian Schwarzmüller
+44,Rust Programming - The Complete Guide,Systems programming with memory safety and speed,rust systems-programming programming,Programming,Advanced,28,Andrei Neagoie
+45,C++ Programming - From Beginner to Advanced,Modern C++20 with OOP templates and STL,c-plus-plus programming oop,Programming,Intermediate,30,Daniel Gakwaya
+46,Complete Java Masterclass,Java 17+ Spring Boot REST APIs and more,java spring spring-boot backend,Programming,Intermediate,60,Tim Buchalka
+47,Complete Salesforce Administrator Certification,Pass the Salesforce Admin exam and manage orgs,salesforce crm certification,Business,Intermediate,16,Mike Wheeler
+48,Google Analytics 4 (GA4) Masterclass,Track and analyze your website traffic like a pro,google-analytics analytics marketing,Marketing,Intermediate,8,Anke Audenaert
+49,Complete Personal Finance Course,Budgeting investing taxes and retirement planning,personal-finance investing budgeting,Finance,Beginner,10,Chris Haroun
+50,Emotional Intelligence for Leaders,Master EQ and become a better leader,emotional-intelligence leadership soft-skills,Soft Skills,All Levels,8,Robin Hills
+51,Public Speaking and Presentation Skills,Speak confidently and deliver powerful presentations,public-speaking presentation communication,Soft Skills,All Levels,12,TJ Walker
+52,Time Management Mastery,Do more in less time,time-management productivity focus,Soft Skills,All Levels,6,Chris Croft
+53,Negotiation Skills - Become a Master Negotiator,Win-win negotiation tactics and strategies,negotiation communication business,Soft Skills,Intermediate,8,Chris Croft
+54,Complete Spanish Course - Beginner to Advanced,Fluent Spanish with grammar and conversation,spanish language learning conversation,Language Learning,All Levels,28,Olly Richards
+55,French Language - Complete A1 to B2,From beginner to intermediate French,french grammar conversation language,Language Learning,Intermediate,25,Damon Dominique
+56,Japanese for Beginners - Hiragana Katakana Kanji,Learn Japanese from zero,japanese anime language learning,Language Learning,Beginner,14,Yuko Sensei
+57,German Language A1 to B2,Complete German course with native speaker,german grammar conversation language,Language Learning,Intermediate,20,Sandra Smith
+58,Mandarin Chinese for Beginners,Tones characters and everyday conversation,chinese mandarin language pinyin,Language Learning,Beginner,12,Linda Mandarin
+59,Meditation and Mindfulness Masterclass,Reduce stress and live in the present,mindfulness meditation mental-health,Personal Development,All Levels,6,Melli O'Brien
+60,Creative Writing - Write Your First Novel,From idea to finished manuscript,creative-writing fiction storytelling,Creative,Intermediate,18,Brandon Sanderson
+61,Screenwriting Masterclass,Write scripts for Hollywood and streaming,screenwriting film storytelling,Creative,Intermediate,16,Paul Castro
+62,Music Production in Ableton Live,Produce electronic music from scratch,ableton music-production daw,Creative,Beginner,14,Tomas George
+63,Guitar Masterclass - Beginner to Pro,Acoustic and electric guitar lessons,guitar music chords scales,Creative,All Levels,20,Erich Andreas
+64,Piano for Beginners - Learn Your Favorite Songs,Play piano by ear and read sheet music,piano music keyboard,Creative,Beginner,10,Jacques Lutz
+65,Voice Acting Masterclass,Professional voice-over techniques,voice-acting acting performance,Creative,Intermediate,12,Paul Jenkins
+66,Complete Adobe Premiere Pro CC Course,Edit videos like a Hollywood professional,premiere-pro video-editing filmmaking,Creative,Intermediate,18,Phil Ebiner
+67,DaVinci Resolve 18 - Complete Video Editing Course,Color grading and professional editing,davinci-resolve video-editing color-grading,Creative,Intermediate,16,Louay Zambarakji
+68,Complete Canva Design Course,Create stunning graphics and social media content,canva graphic-design social-media,Design,Beginner,6,Ronny Hermosa
+69,3D Modeling with Maya,Professional 3D modeling and animation,maya 3d-modeling animation,Design,Intermediate,25,Lucas Ridley
+70,Complete Ethical Hacking Bootcamp,Kali Linux Metasploit Nmap and more,ethical-hacking penetration-testing cybersecurity,Security,Beginner,25,Heath Adams
+71,CompTIA Security+ (SY0-701) Complete Course,Pass the Security+ exam and start your cybersecurity career,security-plus comptia cybersecurity,Security,Intermediate,18,Jason Dion
+72,CISSP Certification - All Domains,Become a Certified Information Systems Security Professional,cissp cybersecurity certification,Security,Advanced,40,Inside Cloud and Security
+73,Complete DevOps Bootcamp - Terraform Ansible Jenkins,Infrastructure as Code and CI/CD pipelines,devops terraform ansible jenkins,DevOps,Intermediate,22,Nana Janashia
+74,Machine Learning with Python - Full Course,From linear regression to neural networks,python machine-learning scikit-learn,Data Science,Intermediate,30,freeCodeCamp Team
+75,Deep Learning Specialization,Andrew Ng’s legendary deep learning course,deep-learning tensorflow pytorch,AI,Advanced,80,Andrew Ng
+76,Generative AI for Everyone,Understand and use ChatGPT Midjourney and more,generative-ai ai chatgpt,AI,Beginner,6,Andrew Ng
+77,LangChain & LlamaIndex - Build AI Apps,Create RAG agents and chatbots with LLMs,langchain llama-index rag,AI,Intermediate,14,Andrei Neagoie
+78,Prompt Engineering Masterclass,Write perfect prompts for GPT-4 Claude and Gemini,prompt-engineering generative-ai,AI,Beginner,5,Sandra Kublik
+79,Complete ChatGPT & OpenAI API Course,Build apps with GPT-4 vision assistants and more,openai-api gpt-4 python,AI,Intermediate,10,Andrei Neagoie
+80,Complete Next.js Developer in 2025,Build production apps with Next.js 14 App Router,next.js react fullstack javascript,Web Development,Intermediate,28,Andrei Neagoie
+81,TypeScript - The Complete Developer Guide,Master TypeScript with React Node and more,typescript javascript programming,Programming,Intermediate,18,Stephen Grider
+82,Solidity & Smart Contract Development,Build and deploy on Ethereum and Polygon,solidity ethereum blockchain web3,Blockchain,Intermediate,16,Andrei Neagoie
+83,Complete Web3 Blockchain Bootcamp,Ethereum Solana Polkadot and DeFi,web3 blockchain defi nft,Blockchain,Beginner,20,Andrei Neagoie
+84,Complete NFT Masterclass - Create and Sell NFTs,From art to code to marketplaces,nft blockchain opensea,Blockchain,Beginner,8,Clarian North
+85,Complete Cryptocurrency Investment Course,Bitcoin Ethereum altcoins and trading strategies,cryptocurrency investing trading,Finance,Beginner,12,Mohsen Hassan
+86,Complete Excel Dashboard Course,Build interactive dashboards with slicers and charts,excel dashboards data-visualization,Business,Intermediate,12,Leila Gharani
+87,PowerPoint Masterclass - Design Like a Pro,Create stunning presentations,powerpoint presentation design,Business,Beginner,8,Andrzej Pach
+88,Complete Trello Course - From Beginner to Pro,Master Trello for personal and team productivity,trello productivity project-management,Soft Skills,Beginner,5,Chris Croft
+89,Notion Masterclass - Build Your Second Brain,All-in-one workspace for notes tasks and databases,notion productivity knowledge-management,Soft Skills,All Levels,6,Ali Abdaal
+90,Complete Obsidian Course,Build a personal knowledge base with Obsidian,obsidian markdown pkms,Soft Skills,All Levels,5,August Bradley
+91,Complete Adobe XD Course,Design and prototype apps and websites,adobe-xd ui ux prototyping,Design,Beginner,10,Daniel Walter Scott
+92,Complete Figma Masterclass,UI/UX design and prototyping with Figma,figma ui ux design prototyping,Design,Beginner,14,Daniel Walter Scott
+93,Complete Sketch App Course,Professional UI design for macOS,sketch ui design macos,Design,Beginner,8,Daniel Walter Scott
+94,Microservices with Spring Boot and Spring Cloud,Build scalable microservices with Netflix OSS,spring-boot spring-cloud microservices,Web Development,Advanced,22,Andrei Neagoie
+95,System Design Interview - Full Course,Low-level and high-level system design for FAANG,system-design interviews scalability,Programming,Advanced,20,Gaurav Sen
+96,Complete Data Structures and Algorithms,LeetCode HackerRank and interview prep,algorithms data-structures leetcode,Programming,Intermediate,30,Andrei Neagoie
+97,Complete Linux Administration Bootcamp,Red Hat CentOS Ubuntu and more,linux system-administration server,DevOps,Intermediate,18,Jason Cannon
+98,Complete Git & GitHub Bootcamp,From beginner to pro with branching and CI/CD,git github version-control,DevOps,Beginner,10,Andrei Neagoie
+99,Complete PostgreSQL Masterclass,Advanced SQL performance tuning and administration,postgresql database sql,Databases,Advanced,16,Joshua Otwell
+100,Complete MongoDB Course,NoSQL databases with Node.js and Python,mongodb nosql database,Databases,Intermediate,12,Andrei Neagoie
+101,Complete Redis Course,Caching sessions and real-time apps with Redis,redis caching database,Databases,Intermediate,8,Andrei Neagoie
+102,Complete GraphQL Course,Build APIs with GraphQL Apollo and React,graphql apollo-server backend,Web Development,Intermediate,10,Andrei Neagoie
+103,Complete REST API Course,Build and secure RESTful APIs with Node Express and Django,rest-api backend web-development,Web Development,Intermediate,12,Andrei Neagoie
+104,Complete gRPC Course,High-performance RPC with Protocol Buffers,grpc microservices protobuf,Web Development,Advanced,10,Stephane Maarek
+105,Complete RabbitMQ Course,Message queues and asynchronous processing,rabbitmq messaging queue,DevOps,Intermediate,8,Stephane Maarek
+106,Complete Kafka Course,Event streaming with Apache Kafka,kafka streaming big-data,DevOps,Intermediate,12,Stephane Maarek
+107,Complete CI/CD with Jenkins,Build pipelines and automate deployments,jenkins ci-cd devops,DevOps,Intermediate,10,Andrei Neagoie
+108,Complete Terraform Course,Infrastructure as Code on AWS Azure GCP,terraform iac devops,DevOps,Intermediate,14,Nana Janashia
+109,Complete Ansible Course,Configuration management and automation,ansible devops automation,DevOps,Intermediate,10,Andrei Neagoie
+110,Complete Prometheus & Grafana Course,Monitoring and alerting for modern apps,prometheus grafana monitoring,DevOps,Intermediate,10,Stephane Maarek
+111,Complete AWS Lambda Course,Serverless applications with Node Python and Java,aws-lambda serverless cloud,Cloud Computing,Intermediate,8,Stephane Maarek
+112,Complete Serverless Framework Course,Deploy serverless apps with AWS Lambda and DynamoDB,serverless-framework serverless aws,Cloud Computing,Intermediate,6,Ryan Jones
+113,Complete Firebase Course,Build apps with Firestore Auth and Hosting,firebase google cloud mobile,Web Development,Intermediate,12,Andrei Neagoie
+114,Complete Supabase Course,Open-source Firebase alternative with PostgreSQL,supabase postgres backend,Web Development,Intermediate,8,Andrei Neagoie
+115,Complete PocketBase Course,Backend in 1 file with PocketBase,pocketbase backend sqlite,Web Development,Beginner,5,Andrei Neagoie
+116,Complete SvelteKit Course,Full-stack with Svelte and SvelteKit,svelte sveltekit frontend,Web Development,Intermediate,10,Andrei Neagoie
+117,Complete Nuxt.js Course,Vue.js with server-side rendering,nuxt vue ssr,Web Development,Intermediate,12,Andrei Neagoie
+118,Complete Remix Course,Full-stack React with Remix,remix react fullstack,Web Development,Intermediate,8,Kent C. Dodds
+119,Complete Astro Course,Build blazing-fast websites with Astro,astro web-performance frontend,Web Development,Intermediate,6,Andrei Neagoie
+120,Complete Tailwind CSS Course,Utility-first CSS for modern apps,tailwind css frontend design,Web Development,Beginner,8,Andrei Neagoie
+121,Complete Alpine.js Course,Lightweight JavaScript for interactivity,alpine.js javascript frontend,Web Development,Beginner,4,Andrei Neagoie
+122,Complete HTMX Course,Hypermedia-driven applications with HTMX,htmx hypermedia backend,Web Development,Intermediate,6,Andrei Neagoie
+123,Complete FastAPI Course,Modern Python web framework,fastapi python backend,Web Development,Intermediate,10,Andrei Neagoie
+124,Complete Django REST Framework Course,Build APIs with Django and DRF,django-rest-framework python api,Web Development,Intermediate,12,Andrei Neagoie
+125,Complete Laravel Course,PHP framework for modern web apps,laravel php backend,Web Development,Intermediate,18,Andrei Neagoie
+126,Complete Ruby on Rails Course,Build web apps with Rails 7,ruby-on-rails ruby backend,Web Development,Intermediate,16,Andrei Neagoie
+127,Complete Phoenix Framework Course,Elixir and real-time apps with Phoenix,phoenix elixir backend,Web Development,Advanced,14,Andrei Neagoie
+128,Complete NestJS Course,Node.js framework with TypeScript,nestjs node typescript backend,Web Development,Intermediate,12,Andrei Neagoie
+129,Complete .NET 8 Course,Build apps with C# and ASP.NET Core,dotnet c-sharp backend,Web Development,Intermediate,20,Andrei Neagoie
+130,Complete Rust Web Development,Full-stack with Axum and Leptos,rust web-development backend,Web Development,Advanced,16,Andrei Neagoie
+131,Complete Go Web Development,Fiber Gin and Templ,golang web-development backend,Web Development,Intermediate,12,Andrei Neagoie
+132,Complete Kubernetes for Developers,Deploy and manage apps on K8s,kubernetes containers devops,DevOps,Intermediate,10,Nana Janashia
+133,Complete Helm Course,Package and deploy on Kubernetes,helm kubernetes devops,DevOps,Intermediate,6,Nana Janashia
+134,Complete ArgoCD Course,GitOps delivery on Kubernetes,argocd gitops devops,DevOps,Intermediate,5,Nana Janashia
+135,Complete Istio Course,Service mesh for Kubernetes,istio service-mesh devops,DevOps,Advanced,8,Nana Janashia
+136,Complete AWS DevOps Professional,Pass the DOP-C02 exam,aws devops certification,DevOps,Advanced,25,Stephane Maarek
+137,Complete Azure DevOps Course,CI/CD with Azure Pipelines,azure devops ci-cd,DevOps,Intermediate,10,Andrei Neagoie
+138,Complete Google Cloud Professional DevOps Engineer,Pass the GCP DevOps exam,gcp devops cloud,DevOps,Advanced,20,Stephane Maarek
+139,Complete Machine Learning Operations (MLOps),Deploy and monitor ML models in production,mlops machine-learning devops,AI,Advanced,16,Andrei Neagoie
+140,Complete Data Engineering Bootcamp,Spark Airflow and cloud data pipelines,data-engineering spark airflow,Data Engineering,Intermediate,25,Andrei Neagoie
+141,Complete Snowflake Course,Cloud data warehouse and analytics,snowflake data-warehouse sql,Data Engineering,Intermediate,10,Andrei Neagoie
+142,Complete Databricks Course,Lakehouse platform with Spark and Delta Lake,databricks spark data-engineering,Data Engineering,Intermediate,12,Andrei Neagoie
+143,Complete dbt (data build tool) Course,Transform data in your warehouse,dbt analytics data-engineering,Data Engineering,Intermediate,8,Andrei Neagoie
+144,Complete Apache Airflow Course,Orchestrate data pipelines,airflow data-engineering orchestration,Data Engineering,Intermediate,10,Andrei Neagoie
+145,Complete Apache Spark Course,Big data processing with PySpark,spark pyspark big-data,Data Engineering,Intermediate,14,Andrei Neagoie
+146,Complete Hadoop & Big Data Course,Legacy big data stack,hadoop big-data hdfs,Data Engineering,Intermediate,12,Andrei Neagoie
+147,Complete Power BI Desktop & Service,From beginner to DAX master,power-bi dax business-intelligence,Business Intelligence,Intermediate,14,Maven Analytics
+148,Complete Looker & Looker Studio Course,Google’s BI and data visualization,looker data-visualization analytics,Business Intelligence,Intermediate,8,Maven Analytics
+149,Complete Metabase Course,Open-source BI and dashboards,metabase analytics business-intelligence,Business Intelligence,Beginner,6,Andrei Neagoie
+150,Complete Tableau Prep & Desktop,Data prep and visualization with Tableau,tableau data-visualization analytics,Business Intelligence,Intermediate,10,Maven Analytics
+151,Complete Excel for Business Analysts,Pivot tables Power Query and VBA,excel business-analysis analytics,Business,Intermediate,12,Leila Gharani
+152,Complete SQL for Data Analysts,Window functions CTEs and optimization,sql analytics database,Data Science,Intermediate,10,Andrei Neagoie
+153,Complete Python for Data Analysts,Pandas NumPy and visualization,python pandas data-analysis,Data Science,Beginner,12,Andrei Neagoie
+154,Complete R for Data Science,Tidyverse and statistical modeling,r-statistics data-science tidyverse,Data Science,Intermediate,14,Kirill Eremenko
+155,Complete Statistics for Data Science,Probability hypothesis testing and regression,statistics data-science math,Data Science,Intermediate,10,Andrei Neagoie
+156,Complete A/B Testing Course,Design run and analyze experiments,ab-testing analytics growth,Marketing,Intermediate,8,Andrei Neagoie
+157,Complete Growth Marketing Course,From acquisition to retention,growth-marketing marketing analytics,Marketing,Intermediate,12,Andrei Neagoie
+158,Complete Email Marketing Masterclass,Klaviyo Mailchimp and automation,email-marketing marketing automation,Marketing,Intermediate,10,Andrei Neagoie
+159,Complete YouTube Masterclass,Grow your channel and monetize,youtube content-creation marketing,Marketing,Beginner,12,Andrei Neagoie
+160,Complete TikTok Marketing Course,Go viral and build a brand,tiktok social-media marketing,Marketing,Beginner,6,Andrei Neagoie
+161,Complete LinkedIn Marketing Course,Personal branding and B2B leads,linkedin marketing b2b,Marketing,Intermediate,8,Andrei Neagoie
+162,Complete Personal Branding Course,Build your online presence,personal-branding marketing career,Soft Skills,All Levels,8,Andrei Neagoie
+163,Complete Resume & CV Masterclass,Land your dream job,resume career job-search,Soft Skills,All Levels,6,Andrei Neagoie
+164,Complete Job Interview Masterclass,Ace technical and behavioral interviews,interview career job-search,Soft Skills,All Levels,10,Andrei Neagoie
+165,Complete Freelancing on Upwork,Win clients and build a 6-figure business,freelancing upwork career,Soft Skills,All Levels,8,Andrei Neagoie
+166,Complete Productivity Masterclass,Work smarter not harder,productivity focus habits,Soft Skills,All Levels,6,Ali Abdaal
+167,Complete Habit Building Course,Atomic habits and behavior change,habits personal-development psychology,Personal Development,All Levels,5,James Clear
+168,Complete Stoicism Course,Modern guide to ancient philosophy,stoicism philosophy personal-development,Personal Development,All Levels,6,Ryan Holiday
+169,Complete Minimalism Course,Live better with less,minimalism lifestyle personal-development,Personal Development,All Levels,5,The Minimalists
+170,Complete Digital Nomad Lifestyle,Work from anywhere,digital-nomad remote-work lifestyle,Personal Development,All Levels,8,Andrei Neagoie
+171,Complete Yoga for Beginners,Gentle yoga and mindfulness,yoga wellness fitness,Health & Fitness,Beginner,10,Adriene Mishler
+172,Complete Home Workout Course,No gym required,fitness workout home-exercise,Health & Fitness,Beginner,8,Andrei Neagoie
+173,Complete Nutrition Masterclass,Eat for health and performance,nutrition diet wellness,Health & Fitness,All Levels,10,Andrei Neagoie
+174,Complete Sleep Mastery,Sleep better and wake up refreshed,sleep wellness health,Health & Fitness,All Levels,6,Matthew Walker
+175,Complete Parenting Masterclass,Raise happy confident kids,parenting family psychology,Personal Development,All Levels,12,Dr. Becky Kennedy
+176,Complete Drawing Masterclass,From beginner to pro artist,drawing sketching art,Creative,Beginner,14,Andrei Neagoie
+177,Complete Watercolor Painting Course,Beautiful watercolor techniques,watercolor painting art,Creative,Beginner,10,Anna Mason
+178,Complete Oil Painting Course,Traditional oil painting techniques,oil-painting art fine-art,Creative,Intermediate,12,Andrei Neagoie
+179,Complete Acrylic Painting Course,Modern acrylic techniques,acrylic-painting art,Creative,Beginner,8,Andrei Neagoie
+180,Complete Calligraphy & Hand Lettering,Beautiful writing and design,calligraphy hand-lettering art,Creative,Beginner,6,Andrei Neagoie
+181,Complete Procreate Course,Digital art on iPad,procreate digital-art illustration,Creative,Beginner,12,Andrei Neagoie
+182,Complete Character Design Course,Create memorable characters,character-design illustration art,Creative,Intermediate,10,Andrei Neagoie
+183,Complete Comic Book Creation,From script to finished comic,comic-book illustration storytelling,Creative,Intermediate,14,Andrei Neagoie
+184,Complete Animation with Adobe Animate,2D animation and motion graphics,adobe-animate animation 2d,Creative,Intermediate,12,Andrei Neagoie
+185,Complete Stop Motion Animation,Create films with clay and toys,stop-motion animation filmmaking,Creative,Intermediate,10,Andrei Neagoie
+186,Complete Filmmaking Masterclass,From idea to finished film,filmmaking cinematography storytelling,Creative,Intermediate,20,Andrei Neagoie
+187,Complete Drone Photography & Videography,Fly shoot and edit with DJI drones,drone cinematography photography,Creative,Beginner,8,Andrei Neagoie
+188,Complete Podcasting Course,Start and grow your podcast,podcasting audio content-creation,Creative,Beginner,10,Andrei Neagoie
+189,Complete Voice Training for Singers,Develop your singing voice,singing voice-training music,Creative,All Levels,12,Andrei Neagoie
+190,Complete Songwriting Course,Write songs that move people,songwriting music creativity,Creative,Intermediate,10,Andrei Neagoie
+191,Complete Music Theory Course,From beginner to advanced,music-theory composition,Creative,All Levels,14,Andrei Neagoie
+192,Complete DJ Masterclass,Mix and perform like a pro,dj music performance,Creative,Beginner,10,Andrei Neagoie
+193,Complete Electronic Music Production,EDM trap and house in FL Studio,fl-studio music-production edm,Creative,Intermediate,16,Andrei Neagoie
+194,Complete Logic Pro X Course,Apple’s professional DAW,logic-pro music-production daw,Creative,Intermediate,14,Andrei Neagoie
+195,Complete Ableton Live Suite Course,Everything in Ableton Live,ableton-live music-production daw,Creative,Intermediate,20,Andrei Neagoie
+196,Complete Spanish for Beginners,Speak Spanish from day one,spanish language beginner conversation,Language Learning,Beginner,12,Olly Richards
+197,French A1 to B2 Complete Course,Fluent French in months,french language grammar conversation,Language Learning,Intermediate,28,Damon Dominique
+198,Japanese for Beginners,Learn Hiragana Katakana and basic conversation,japanese language anime travel,Language Learning,Beginner,10,Yuko Sensei
